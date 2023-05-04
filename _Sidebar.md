@@ -12,7 +12,7 @@
  - [Protégé](https://protege.stanford.edu/)
  - [Phenoscape](https://phenoscape.org/)
  - [SCATE](https://scate.phenoscape.org/)
- - [Guide to character annotation (by Phenoscape Team)](https://wiki.phenoscape.org/wiki/Guide_to_Character_Annotation)
+ - [Guide to character annotation](https://wiki.phenoscape.org/wiki/Guide_to_Character_Annotation)
 
 
 </div>
