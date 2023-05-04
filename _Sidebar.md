@@ -5,6 +5,7 @@
  ## Navigation
  - [Home](https://github.com/diegosasso/workshop_evolution2023/wiki/)
  - [Schedule](https://github.com/diegosasso/workshop_evolution2023/wiki/Schedule)
+ - [Suggested Readings](https://github.com/diegosasso/workshop_evolution2023/wiki/Suggested-Readings)
 
  ## Resources
  - [OBO Foundry](https://obofoundry.org/)
