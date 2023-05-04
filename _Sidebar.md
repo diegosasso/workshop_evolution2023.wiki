@@ -5,6 +5,7 @@
  ## Navigation
  - [Home](https://github.com/diegosasso/workshop_evolution2023/wiki/)
  - [Schedule](https://github.com/diegosasso/workshop_evolution2023/wiki/Schedule)
+ - [Pre-workshop preparation](https://github.com/diegosasso/workshop_evolution2023/wiki/Pre-workshop-preparation)
  - [Suggested Readings](https://github.com/diegosasso/workshop_evolution2023/wiki/Suggested-Readings)
 
  ## Resources
