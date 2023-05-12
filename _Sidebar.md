@@ -11,11 +11,11 @@
  ## OntoPhylo Overview
 
  ## Tutorials
- - [Tutorial 1](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
- - [Tutorial 2](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-PARAMO)
- - [Tutorial 3](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
- - [Tutorial 4](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
- - [Tutorial 5](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
+ - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
+ - [Tutorial 2 - PARAMO](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-PARAMO)
+ - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
+ - [Tutorial 4 - Morphospace Dynamics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
+ - [Tutorial 5 - Graphics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
 
  ## Resources
  - [OBO Foundry](https://obofoundry.org/)
