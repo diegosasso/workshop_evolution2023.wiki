@@ -1,3 +1,3 @@
 ## OntoPhylo Workflow
 
-More information soon!
+*OntoPhylo* implements the PARAMO pipeline (Tarasov et al. [2019]( https://doi.org/10.1093/isd/ixz009)) in R and expands it by allowing researchers to make different types of inferences from stochastic maps of amalgamated characters. The *OntoPhylo* workflow consists of two main steps: (1) character annotation and coding; and (2) the PARAMO pipeline itself. The different types of inferences are implemented in three applications: (1) inferring evolutionary rates on branches; (2) reconstructing morphospace dynamics; and (3) assessing rates of anatomical entities at different levels of the anatomical hierarchy.
