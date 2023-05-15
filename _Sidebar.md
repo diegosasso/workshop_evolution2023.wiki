@@ -9,6 +9,7 @@
  - [Suggested Readings](https://github.com/diegosasso/workshop_evolution2023/wiki/Suggested-Readings)
 
  ## OntoPhylo Workflow
+ - [OntoPhylo Workflow](https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow)
 
  ## Tutorials
  - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
