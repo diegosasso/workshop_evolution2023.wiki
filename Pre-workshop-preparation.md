@@ -1,3 +1,21 @@
+
 ## Pre-workshop preparation
 
-More information soon!
+For the main hands-on activities of the workshop, it is necessary to have R/Rstudio installed on your computer. It is also necessary to install our new package [ontophylo](https://github.com/diegosasso/ontophylo). Please use the link for the installation instructions. The workshop tutorials will also make use of some additional R packages for running analyses and plotting figures. Please, check the following list of packages that need to be installed.
+
+You can install all the additional packages necessary for the workshop by running the chunk below in R/RStudio:
+```R
+install.packages("ape")
+install.packages("phytools")
+install.packages("geiger")
+install.packages("corHMM")
+install.packages("ontoFAST")
+install.packages("ontologyIndex")
+install.packages("tidyverse")
+install.packages("grid")
+install.packages("grImport")
+install.packages("gganimate")
+install.packages("RColorBrewer")
+```
+
+In this workshop, we will go through the main steps and applications of the *OntoPhylo* [workflow]( https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow). Please, check it out. You need to clone the workshop repo (https://github.com/diegosasso/workshop_evolution2023) and set it as your working directory in R/RStudio.
