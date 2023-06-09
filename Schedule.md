@@ -12,5 +12,5 @@
 ## Afternoon
 * 01:30 pm - 03:30 pm -- Demo and hands-on activities with OntoPhylo and PARAMO. (continuation)
 * 03.30 pm - 03.45 pm -- Break
-* 03:45 pm - 04:45 pm -- Demo Phenoscript.
+* 03:45 pm - 04:45 pm -- Demo Phenoscript (optional).
 * 04:45 pm - 05:30 pm -- Closing, feedback and suggestions.
