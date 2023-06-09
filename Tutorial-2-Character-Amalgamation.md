@@ -1,4 +1,4 @@
-# OntoPhylo Tutorial: PARAMO
+# OntoPhylo Tutorial: PARAMO: Character Amalgamation
 
 Authors: *Diego S. Porto and Sergei Tarasov*
 
