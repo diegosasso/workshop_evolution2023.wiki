@@ -6,7 +6,7 @@
 
 ## OntoPhylo Workflow
 
-*OntoPhylo* implements the PARAMO pipeline (Tarasov et al. [2019]( https://doi.org/10.1093/isd/ixz009)) in R and expands it by allowing researchers to make different types of inferences from stochastic maps of amalgamated characters. The *OntoPhylo* workflow consists of two main steps: (1) character annotation and coding; and (2) the PARAMO pipeline itself. The different types of inferences are implemented in three applications: (1) inferring evolutionary rates on branches; (2) reconstructing morphospace dynamics; and (3) assessing rates of anatomical entities at different levels of the anatomical hierarchy.
+*OntoPhylo* implements the PARAMO pipeline (Tarasov et al. [2019]( https://doi.org/10.1093/isd/ixz009)) in R and expands it by allowing researchers to make different types of inferences from stochastic maps of amalgamated characters. The PARAMO pipeline consists of two main steps: (1) character annotation and coding; and (2) stochastic mapping and ontology-informed character amalgamation. The different types of inferences are implemented in three applications: (1) inferring evolutionary rates on branches; (2) reconstructing morphospace dynamics; and (3) assessing rates of anatomical entities at different levels of the anatomical hierarchy.
 
 <p align="center">
  [[https://github.com/diegosasso/workshop_evolution2023/blob/main/wiki_figures/Figure_pipeline.png | height=800px | width=900px]]
@@ -20,7 +20,7 @@ Character annotation, for the purposes of this workshop, is the process of linki
 
 For the purposes of the PARAMO pipeline, all characters are assumed to be independent. As discussed above, however, this is often not true for many characters due to anatomical dependencies. In such cases, dependent characters should be merged and recoded before moving to STEP 2. A more detailed discussion on how to code dependent/inapplicable characters can be found elsewhere (e.g., Tarasov [2019](https://doi.org/10.1093/sysbio/syz005), [2020](https://doi.org/10.1093/sysbio/syz050), [2023](https://doi.org/10.1093/sysbio/syad005); Simões et al. [2023](https://doi.org/10.1093/sysbio/syad006)). In the example data sets used in the tutorials of this workshop, selected characters have no dependencies.
 
-## STEP 2. PARAMO
+## STEP 2. Stochastic mapping and character amalgamation
 The PARAMO pipeline is presented in detail in Tarasov et al. [2019]( https://doi.org/10.1093/isd/ixz009). In summary, it consists of: (i) given a series of stochastic maps obtained from characters referring to multiple anatomical entities, (ii) use their ontology annotations to amalgamate maps based on a given query. The amalgamation is user-defined and depends on the researcher’s interest. For example, a researcher can amalgamate stochastic maps based on a selected anatomical region (e.g., retrieve all characters from `head`). The PARAMO pipeline is described in detail in [Tutorial 2]( https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-PARAMO).
 
 ## APPLICATION 1. Estimating branch rates
