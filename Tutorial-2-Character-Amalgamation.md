@@ -92,7 +92,7 @@ for (i in 1:length(br_chars)) {
 }
 ```
 
-# STEP 2. PARAMO: amalgamating stochastic character maps
+# STEP 2. Amalgamating stochastic character maps
 
 Now, we will finally amalgamate the individual character histories to describe the combined histories of all characters from each anatomical region.
 
