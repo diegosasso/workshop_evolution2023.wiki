@@ -13,7 +13,7 @@
 
  ## Tutorials
  - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
- - [Tutorial 2 - PARAMO](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-PARAMO)
+ - [Tutorial 2 - Character Amalgamation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-Character-Amalgamation)
  - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
  - [Tutorial 4 - Morphospace Dynamics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
  - [Tutorial 5 - Graphics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
