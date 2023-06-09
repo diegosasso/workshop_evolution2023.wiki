@@ -1,5 +1,5 @@
 
-# OntoPhylo Tutorial: Character Annotation
+# OntoPhylo Tutorial: PARAMO: Character Annotation
 Authors: *Diego S. Porto and Sergei Tarasov*
 
 # STEP 0. Install and load packages
