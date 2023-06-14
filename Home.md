@@ -42,10 +42,10 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 * 04:45 pm - 05:30 pm -- Closing, feedback and suggestions.
 
 
-## Organizers
+# Organizers
 [Diego S. Porto](https://scholar.google.com/citations?user=hRTdDu4AAAAJ&hl) and [Sergei Tarasov](https://www.tarasovlab.com), Finnish Museum of Natural History, Helsinki, Finland
 
-## Funding and Sponsorship
+# Funding and Sponsorship
 * Academy of Finland (346294 and 339576)
 * Society of Systematic Biologists
 
