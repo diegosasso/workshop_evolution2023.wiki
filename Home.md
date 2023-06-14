@@ -1,3 +1,12 @@
+
+# Workshop: Reconstructing evolutionary dynamics of phenomes using new ontology-informed phylogenetic methods
+
+
+<p align="center">
+  <img src="https://github.com/diegosasso/workshop_evolution2023/blob/main/wiki_figures/ontophylo.png" alt="Ontophylo" height="300px" width="300px">
+</p>
+
+
 # Overview
 Ancestral character state reconstruction drives much of the research in biology by providing insight into the mode and tempo of trait evolution. However, comparative phylogenetics has been largely lacking a method for reconstructing the ancestral phenomes---entities that consist of ensembles of multiple discrete traits, such as entire organismal anatomies or body regions.
 
@@ -28,14 +37,14 @@ In this workshop, we aim to demonstrate how our new R package OntoPhylo can be u
 * 09:00 am - 10:00 am -- Talk: Introduction to ontologies and semantics modeling. (Sergei Tarasov)
 * 10:00 am - 10:15 am -- Break
 * 10:15 am - 11:15 am -- Talk: Introduction to OntoPhylo. (Diego Porto)
-* 11.15 am - 11.30 am -- Break 
+* 11:15 am - 11:30 am -- Break 
 * 11:30 am - 12:30 pm -- Demo with OntoPhylo and PARAMO. (Diego Porto)
 * 12:30 pm - 01:30 pm -- Lunchtime
 
 ## Afternoon
 
 * 01:30 pm - 03:30 pm -- Demo and hands-on activities with OntoPhylo and PARAMO. (continuation)
-* 03.30 pm - 03.45 pm -- Break
+* 03:30 pm - 03:45 pm -- Break
 * 03:45 pm - 04:45 pm -- Demo and hands-on activities with OntoPhylo and PARAMO. (continuation)
 * 04:45 pm - 05:30 pm -- Closing, feedback and suggestions.
 
