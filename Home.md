@@ -1,15 +1,42 @@
-## Overview
+# Overview
 Ancestral character state reconstruction drives much of the research in biology by providing insight into the mode and tempo of trait evolution. However, comparative phylogenetics has been largely lacking a method for reconstructing the ancestral phenomes---entities that consist of ensembles of multiple discrete traits, such as entire organismal anatomies or body regions.
 
-In this workshop, we aim to demonstrate how our new R package OntoPhylo can be used to reconstruct the evolutionary dynamics of organismal phenomes using non-homogeneous Poisson processes. Specifically, it is capable of: (1) reconstructing evolutionary rate shifts of phenomes across lineages and time; (2) reconstructing the interactive dynamics of organismal morphospace through time; and (3) assessing rates of evolution at different levels of anatomical hierarchy. These reconstructions are based on the PARAMO pipeline that uses ontology-informed amalgamation of individual character histories through their stochastic maps (Tarasov et al. 2019).
+In this workshop, we aim to demonstrate how our new R package OntoPhylo can be used to reconstruct the evolutionary dynamics of organismal phenomes using phylogenetic non-homogeneous Poisson processes (pNHPP). Specifically, it is capable of: (1) reconstructing evolutionary rate shifts of phenomes across lineages and time; (2) reconstructing the interactive dynamics of organismal morphospace through time; and (3) assessing rates of evolution at different levels of anatomical hierarchy. These reconstructions are based on the PARAMO pipeline that uses ontology-informed amalgamation of individual character histories through their stochastic maps (Tarasov et al. 2019).
 
 ## Date and Location
-* June 21 (Wednesday) at the Evolution Meeting 2023 in Albuquerque, NM, USA.
-* Building and Room: TBA
+
+- **Date and Place:** June 21 (Wednesday) at the Evolution Meeting 2023 in Albuquerque, NM, USA.
+
+- **Time:** 8:30 am - 5:30 pm
+
+- **Building and Room:** Albuquerque Convention Center, Ruidoso room (convention center upper level).
+
 
 ## Organizers
-[Diego S. Porto](https://scholar.google.com/citations?user=hRTdDu4AAAAJ&hl) and [Sergei Tarasov](https://scholar.google.com/citations?user=CqTq-BkAAAAJ), Finnish Museum of Natural History, Helsinki, Finland
+[Diego S. Porto](https://scholar.google.com/citations?user=hRTdDu4AAAAJ&hl) and [Sergei Tarasov](https://www.tarasovlab.com), Finnish Museum of Natural History, Helsinki, Finland
 
 ## Funding and Sponsorship
 * Academy of Finland (346294 and 339576)
 * Society of Systematic Biologists
+
+
+# Schedule
+
+## Morning
+
+* 08:30 am - 09:00 am -- Introductions
+* 09:00 am - 10:00 am -- Talk: Introduction to ontologies and semantics modeling. (Sergei Tarasov)
+* 10:00 am - 10:15 am -- Break
+* 10:15 am - 11:15 am -- Talk: Introduction to OntoPhylo. (Diego Porto)
+* 11.15 am - 11.30 am -- Break 
+* 11:30 am - 12:30 pm -- Demo with OntoPhylo and PARAMO. (Diego Porto)
+* 12:30 pm - 01:30 pm -- Lunchtime
+
+## Afternoon
+
+* 01:30 pm - 03:30 pm -- Demo and hands-on activities with OntoPhylo and PARAMO. (continuation)
+* 03.30 pm - 03.45 pm -- Break
+* 03:45 pm - 04:45 pm -- Demo and hands-on activities with OntoPhylo and PARAMO. (continuation)
+* 04:45 pm - 05:30 pm -- Closing, feedback and suggestions.
+
+
