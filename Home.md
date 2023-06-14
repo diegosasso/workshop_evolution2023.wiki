@@ -24,7 +24,7 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 
 # Schedule
 
-## Morning
+### Morning
 
 - **08:30 am - 09:00 am:** General Introduction
 - **09:00 am - 10:00 am:** Talk: Introduction to Ontologies and Semantics Modeling (Sergei Tarasov)
@@ -33,11 +33,11 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 - **11:15 am - 11:30 am:** Break 
 - **11:30 am - 12:30 pm:** Demo with *ontophylo* and *PARAMO* (Diego Porto)
 
- <!-- Blank line inserted here -->
+### Lunch
 
 - **12:30 pm - 01:30 pm:** Lunchtime
 
- <!-- Blank line inserted here -->
+### Afternoon
 
 - **01:30 pm - 03:30 pm:** Demo and Hands-on Activities with *ontophylo* and *PARAMO* (Continuation)
 - **03:30 pm - 03:45 pm:** Break
