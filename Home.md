@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img src="https://github.com/diegosasso/workshop_evolution2023/blob/main/wiki_figures/ontophylo.png" alt="Ontophylo" height="300px" width="300px">
+  <img src="https://github.com/diegosasso/workshop_evolution2023/blob/main/wiki_figures/ontophylo.png" alt="Ontophylo" height="200px" width="200px">
 </p>
 
 
