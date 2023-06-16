@@ -14,12 +14,24 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 
 ## Date and Location
 
-- **Date and Place:** June 21 (Wednesday) at the Evolution Meeting 2023 in Albuquerque, NM, USA.
+- **Date and Place:** June 21st (Wednesday), Evolution Meeting 2023. The Albuquerque Convention Center, Ruidoso room (convention center upper level)
 
 - **Time:** 8:30 am - 5:30 pm
 
-- **Building and Room:** Albuquerque Convention Center, Ruidoso room (convention center upper level).
 
+# Materials
+
+ ## Introduction to *ontophylo* Workflow
+
+ - [*Ontophylo* Workflow](https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow)
+
+ ## Tutorials
+
+ - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
+ - [Tutorial 2 - Character Amalgamation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-Character-Amalgamation)
+ - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
+ - [Tutorial 4 - Morphospace Dynamics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
+ - [Tutorial 5 - Graphics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
 
 
 # Schedule
@@ -45,19 +57,7 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 - **04:45 pm - 05:30 pm:** Closing, Feedback, and Suggestions.
 
 
-# Materials
 
- ## Introduction to *ontophylo* Workflow
-
- - [Ontophylo Workflow](https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow)
-
- ## Tutorials
-
- - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
- - [Tutorial 2 - Character Amalgamation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-Character-Amalgamation)
- - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
- - [Tutorial 4 - Morphospace Dynamics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
- - [Tutorial 5 - Graphics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
 
 # Organizers
 
