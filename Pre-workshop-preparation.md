@@ -19,3 +19,6 @@ install.packages("RColorBrewer")
 ```
 
 In this workshop, we will go through the main steps and applications of the *OntoPhylo* [workflow]( https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow). Please, check it out. You need to clone the workshop repo (https://github.com/diegosasso/workshop_evolution2023) and set it as your working directory in R/RStudio.
+
+Finally, we strongly recommend reading the PARAMO paper (Tarasov et al. [2019](https://doi.org/10.1093/isd/ixz009)) and our out-of-oven preprint on OntoPhylo (Porto et al. [2023](https://www.biorxiv.org/content/10.1101/2023.06.13.544734v1)).
+
