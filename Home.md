@@ -45,6 +45,20 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 - **04:45 pm - 05:30 pm:** Closing, Feedback, and Suggestions.
 
 
+# Materials
+
+ ## Introduction to *ontophylo* Workflow
+
+ - [Ontophylo Workflow](https://github.com/diegosasso/workshop_evolution2023/wiki/OntoPhylo-Workflow)
+
+ ## Tutorials
+
+ - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
+ - [Tutorial 2 - Character Amalgamation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-Character-Amalgamation)
+ - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
+ - [Tutorial 4 - Morphospace Dynamics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-4-Morphospace-Dynamics)
+ - [Tutorial 5 - Graphics](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-5-Graphics)
+
 # Organizers
 
 [Diego S. Porto](https://scholar.google.com/citations?user=hRTdDu4AAAAJ&hl) and [Sergei Tarasov](https://www.tarasovlab.com), Finnish Museum of Natural History, Helsinki, Finland
@@ -52,7 +66,7 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 
 # Funding and Sponsorship
 
-* Academy of Finland (346294 and 339576)
+* Academy of Finland (grants: 346294 and 339576)
 * Society of Systematic Biologists
 
 
