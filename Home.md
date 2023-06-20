@@ -14,7 +14,7 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 
 ## Date and Location
 
-- **Date and Place:** June 21st (Wednesday), Evolution Meeting 2023. The Albuquerque Convention Center, Ruidoso room (convention center upper level)
+- **Date and Place:** June 21st (Wednesday), Evolution Meeting 2023. The Albuquerque Convention Center, Ruidoso room (convention center upper level, room 220)
 
 - **Time:** 8:30 am - 5:30 pm
 
@@ -43,7 +43,8 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 - **10:00 am - 10:15 am:** Break
 - **10:15 am - 11:15 am:** Talk: Introduction to *ontophylo* (Diego Porto)
 - **11:15 am - 11:30 am:** Break 
-- **11:30 am - 12:30 pm:** Demo with *ontophylo* and *PARAMO* (Diego Porto)
+- **11:30 am - 11:45 am:** Demo: Quick start with PARAMO
+- **11:45 am - 12:30 pm:** Demo with *ontophylo* and *PARAMO* (Diego Porto)
 
 ### Lunch
 
