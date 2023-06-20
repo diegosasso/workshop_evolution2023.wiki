@@ -27,7 +27,7 @@ In this workshop, we aim to demonstrate how our new R package [*ontophylo*](http
 
  ## Tutorials
 
- - [Tutorial 0 - Character Annotation using ontoFAST](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial_0)
+ - [Tutorial 0 - Character Annotation using ontoFAST](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-0)
  - [Tutorial 1 - Character Annotation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-1-Character-Annotation)
  - [Tutorial 2 - Character Amalgamation](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-2-Character-Amalgamation)
  - [Tutorial 3 - Estimating Branch Rates](https://github.com/diegosasso/workshop_evolution2023/wiki/Tutorial-3-Estimating-Branch-Rates)
