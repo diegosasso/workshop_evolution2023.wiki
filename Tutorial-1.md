@@ -24,21 +24,23 @@ curved" describing the phenotype of a hymenopteran insect can be
 represented as `Mandible`
 ([HAO_0000506](http://purl.obolibrary.org/obo/HAO_0000506)): `curved`
 ([PATO_0000406](http://purl.obolibrary.org/obo/PATO_0000406)) by linking
-an anatomy term from the Hymenoptera Anatomy Ontology (HAO)
-`\citep{yoder2010}`{=tex} to a quality term from the Phenotype and Trait
-Ontology (PATO) `\citep{gkoutos2005}`{=tex}.
+an anatomy term from the Hymenoptera Anatomy Ontology (HAO) (Yoder et
+al. [2010](https://doi.org/10.1371/journal.pone.0015991)) to a quality
+term from the Phenotype and Trait Ontology (PATO) (Gkoutos et
+al. [2005](https://doi.org/10.1186/gb-2004-6-1-r8)).
 
-For the purposes of the PARAMO pipeline `\citep{tarasoval2019}`{=tex},
-only the anatomy term is necessary to guide character amalgamation. We
-just need to link each character statement (i.e. a column in a character
-matrix) to a specific term from an anatomy ontology that better defines
-the morphological structure under consideration. This procedure is
-called 'annotation'. Annotation can be facilitated by using
-semi-automatic methods such as those implemented in *ontoFAST*
-`\citep{tarasoval2022}`{=tex} but usually still requires expert-based
-input to make the final decision. In this tutorial, we will show how to
-employ pre-annotated characters and semi-automatic annotations to query
-the ontology.
+For the purposes of the PARAMO pipeline (Tarasov et
+al. [2019](https://doi.org/10.1093/sysbio/syz005)), only the anatomy
+term is necessary to guide character amalgamation. We just need to link
+each character statement (i.e. a column in a character matrix) to a
+specific term from an anatomy ontology that better defines the
+morphological structure under consideration. This procedure is called
+'annotation'. Annotation can be facilitated by using semi-automatic
+methods such as those implemented in *ontoFAST* (Tarasov et
+al. [2022](https://doi.org/10.1111/2041-210X.13753)) but usually still
+requires expert-based input to make the final decision. In this
+tutorial, we will show how to employ pre-annotated characters or
+semi-automatic annotations to query the ontology.
 
 # STEP 0. Install and load packages.
 
@@ -115,8 +117,10 @@ The workflow of `ontoFAST` consists of the following steps:
 ## Read in ontology and character matrix
 
 For this tutorial and the following ones, we will use a modified data
-set from `\citet{sharkey2012}`{=tex}. The modified data set contains 239
-morphological characters for 87 species of Hymenoptera.
+set from Sharkey et
+al. ([2012](https://doi.org/10.1111/j.1096-0031.2011.00366.x)). The
+modified data set contains 239 morphological characters for 87 species
+of Hymenoptera.
 
 ``` r
 # Import character matrix.
@@ -211,10 +215,11 @@ tutorial, we will use the Hymenoptera Anatomy Ontology. Terms from this
 ontology were used to manually annotate all character statements, as
 seen in the `hym_annot` object. In the following chunk of code, we will
 first import the HAO ontology in OBO format using the package
-*ontologyIndex* `\citep{greene2017}`{=tex}. Then we will make a query to
-retrieve all characters annotated with terms that are *part_of* three
-main anatomical regions of the Hymenoptera anatomy: head, mesosoma and
-metasoma.
+*ontologyIndex* (Greene et
+al. [2017](https://doi.org/10.1093/bioinformatics/btw763)). Then we will
+make a query to retrieve all characters annotated with terms that are
+*part_of* three main anatomical regions of the Hymenoptera anatomy:
+head, mesosoma and metasoma.
 
 ``` r
 # Import HAO.
