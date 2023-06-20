@@ -13,6 +13,7 @@ And all the other packages. If you have not them installed, please do so by runn
 ```R
 library(tidyverse)
 library(gganimate)
+library(gifski)
 ```
 
 ## Load data
