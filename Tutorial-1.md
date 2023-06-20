@@ -131,7 +131,8 @@ print(hym_mat)
 We will read in Hymenoptera Anatomy Ontology that is embedded in the
 `ontoFAST` package and character statements for the character matrix.
 Ontology can be parsed directly from `.obo` file using `get_OBO`
-function from *ontologyIndex* `\citep{greene2017}`{=tex} package.
+function from the package *ontologyIndex* (Greene et
+al. [2017](https://doi.org/10.1093/bioinformatics/btw763)).
 
 ``` r
 # get ontology
@@ -210,16 +211,12 @@ print(hym_annot)
 ```
 
 To guide the character amalgamations in the PARAMO pipeline, we need
-first to cluster characters based on their ontology annotations. In this
-tutorial, we will use the Hymenoptera Anatomy Ontology. Terms from this
-ontology were used to manually annotate all character statements, as
-seen in the `hym_annot` object. In the following chunk of code, we will
-first import the HAO ontology in OBO format using the package
-*ontologyIndex* (Greene et
-al. [2017](https://doi.org/10.1093/bioinformatics/btw763)). Then we will
-make a query to retrieve all characters annotated with terms that are
-*part_of* three main anatomical regions of the Hymenoptera anatomy:
-head, mesosoma and metasoma.
+first to cluster characters based on their ontology annotations. In the
+following chunk of code, we will import the HAO ontology in OBO format
+again. Then we will make a query to retrieve all characters located on
+three anatomical regions of the Hymenoptera anatomy: head, mesosoma and
+metasoma. The annotated characters are associated with these regions via
+*part_of* or *is_a* relationships form the ontology.
 
 ``` r
 # Import HAO.
