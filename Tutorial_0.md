@@ -1,3 +1,7 @@
+# Character Annotation using ontoFAST
+
+Authors: *Diego S. Porto and Sergei Tarasov*
+
 ## Introduction to ontoFAST
 
 `ontoFAST` aids fast annotations of characters with biological
@@ -50,12 +54,6 @@ The workflow of `ontoFAST` consists of the following steps:
 library("ontoFAST")
 ```
 
-    ## Loading required package: shiny
-
-    ## Loading required package: ontologyIndex
-
-    ## Loading required package: visNetwork
-
 ## Read in ontology and character matrix
 
 We will read in Hymenoptera Anatomy Ontology that is embedded in the
@@ -74,37 +72,6 @@ my.chars <- Sharkey_2011[1:30,1]
 print(my.chars)
 ```
 
-    ##  [1] "Ocellar corona"                                    
-    ##  [2] "Supraantennal groove or depression"                
-    ##  [3] "Notch on medial margin of eye"                     
-    ##  [4] "Position of toruli relative to eyes"               
-    ##  [5] "Position of toruli relative to clypeus"            
-    ##  [6] "Subantennal shelf"                                 
-    ##  [7] "Inner margin of torulus"                           
-    ##  [8] "Subantennal groove"                                
-    ##  [9] "Clypeus"                                           
-    ## [10] "Mandibular foramen"                                
-    ## [11] "Occipital sulcus and ridge"                        
-    ## [12] "Position  occipital foramen"                       
-    ## [13] "Position  posterior tentorial pits"                
-    ## [14] "Sclerotization between occipital and oral foramina"
-    ## [15] "Ventral sclerotization configuration"              
-    ## [16] "Postoccipital bridge"                              
-    ## [17] "Longitudinal sulci on ventral head sclerotization" 
-    ## [18] "Occipital carina"                                  
-    ## [19] "Occipital carina configuration"                    
-    ## [20] "Dorsal tentorial arm"                              
-    ## [21] "Shape  tentorial bridge"                           
-    ## [22] "Corpotendon on tentorial bridge"                   
-    ## [23] "Position of labrum"                                
-    ## [24] "Shape of labrum"                                   
-    ## [25] "Labrum"                                            
-    ## [26] "Exposure of labrum"                                
-    ## [27] "Distal epipharyngeal wall"                         
-    ## [28] "Lateral epipharyngeal brush"                       
-    ## [29] "Epipharyngeal lobe"                                
-    ## [30] "Epipharyngeal setae"
-
 ## Process data and run interactive session
 
 To automatically process the data use `onto_process` function. This
@@ -115,8 +82,6 @@ character statements with ontology terms (`do.annot = TRUE`).
 ``` r
 hao_obo<-onto_process(hao_obo, my.chars, do.annot = TRUE)
 ```
-
-    ## [1] "Doing automatic annotation of characters with ontology terms..."
 
 First, we to create a new environment to store a variable that will
 serve as an input and output for the interactive mode; the new
@@ -146,19 +111,11 @@ character in the interactive session.
 runOntoFast(is_a = c("is_a"), part_of = c("BFO:0000050"), shiny_in="shiny_in", file2save = "OntoFAST_shiny_in.RData")
 ```
 
-    ## Warning in runOntoFast(is_a = c("is_a"), part_of = c("BFO:0000050"), shiny_in =
-    ## "shiny_in", : Run R interactively!
-
 ## Save annotations for downstream analyses
 
 ``` r
 out <- list2edges(ontofast$shiny_in$terms_selected_id)
 out <- cbind(out, get_onto_name(out[,2], hao_obo))
 print(out)
-```
-
-    ##      out
-
-``` r
 write.csv(out, "annotations.csv")
 ```
