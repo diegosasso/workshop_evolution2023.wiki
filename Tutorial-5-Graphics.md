@@ -32,7 +32,7 @@ In this tutorial, we will explore some graphical functions from *grImport* \cite
 
 To instal GhostScript on Mac, download the source distribution. Unzip. Open terminal and navigate to GhostScript folder. Next, execute the following commands in the terminal:
 
-````{bash}
+```{bash}
 ./configure
 make
 sudo make install
@@ -44,6 +44,7 @@ sudo make install
 
 
 If you do not want to install *GhostScript*, then just import the XML file already converted.
+
 ```R
 hym_img <- readRDS("data/hym_img.RDS")
 ```
