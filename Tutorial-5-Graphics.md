@@ -30,6 +30,19 @@ load("RData/step3_nhpp.RData")
 
 In this tutorial, we will explore some graphical functions from *grImport* \citet{murrell2009} to work with vector images in R. *OntoPhylo* is able to color-shade the layers of vector images annotated with ontology terms based on the evolutionary rates of different anatomical entities or anatomical regions. To work with vector images, you have to install [*GhostScript*](https://ghostscript.com/releases/gsdnld.html) in your computer to be able to convert PostScript files, for example those exported from Illustrator, to an XML file that can be read in R.
 
+To instal GhostScript on Mac, download the source distribution. Unzip. Open terminal and navigate to GhostScript folder. Next, execute the following commands in the terminal:
+
+````{bash}
+./configure
+make
+sudo make install
+
+# is all is ok this should work
+ gs --version
+```
+
+
+
 If you do not want to install *GhostScript*, then just import the XML file already converted.
 ```R
 hym_img <- readRDS("data/hym_img.RDS")
