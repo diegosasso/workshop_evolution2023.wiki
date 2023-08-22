@@ -12,7 +12,7 @@ anatomical entities (e.g. entity A connected to entity B) or include
 relative measurements (e.g. entity A wider than long).
 
 Character statements are usually represented as strings of text in
-natural language (=written for humans). In such format, they cannot be
+natural language (=written for humans). In such a format, they cannot be
 easily parsed or reasoned by computers. A simple alternative to make
 them computer-parsable is to convert character statements to semantic
 statements by using a structured data model and standardized syntax.
@@ -48,15 +48,15 @@ Before starting this tutorial, please verify if you already have
 ontophylo, ontoFAST and igraph packages installed. If not, then you can
 install it by running the code below:
 
-``` r
+```r
 remotes::install_github("diegosasso/ontophylo")
 install.packages("ontoFAST")
 install.packages("igraph")
 ```
 
-Now, let's load the package.
+Now, let's load the packages.
 
-``` r
+```r
 library(ontophylo)
 library(ontoFAST)
 ```
@@ -65,7 +65,7 @@ Let's also load some other packages that will be useful in this
 tutorial. If you have not them installed, please do so by running
 `install.packages()`.
 
-``` r
+```r
 library(ontologyIndex)
 library(tidyverse)
 ```
@@ -81,7 +81,7 @@ provided below; the detailed tutorial can be found
 
 The workflow of `ontoFAST` consists of the following steps:
 
-1.  Read in required ontology and character statements:
+1. Read in the required ontology and character statements:
 
     -   Ontology has to be the `.obo` file format or any R file format
         (e.g., `.rmd`, `rda`). The ontology `.obo` files can be
@@ -89,7 +89,7 @@ The workflow of `ontoFAST` consists of the following steps:
         [BioPortal](https://bioportal.bioontology.org/ontologies) or
         [OBO foundry](http://obofoundry.org/).
     -   Character statements must be in a table file format. The tables
-        can imported in `R` in `.csv` fomat. If you have your character
+        can be imported in `R` in `.csv` format. If you have your character
         matrix in `nexus` or `tnt` format, open it in `Mesquite` and
         copy character statements to e.g., `Excel` spreadsheet, then
         save the spreadsheet as a `.csv` file.
@@ -122,39 +122,39 @@ al. ([2012](https://doi.org/10.1111/j.1096-0031.2011.00366.x)). The
 modified data set contains 239 morphological characters for 87 species
 of Hymenoptera.
 
-``` r
+```r
 # Import character matrix.
 hym_mat <- readRDS("data/hym_matrix.RDS")
 print(hym_mat)
 ```
 
-We will read in Hymenoptera Anatomy Ontology that is embedded in the
+We will read in the Hymenoptera Anatomy Ontology that is embedded in the
 `ontoFAST` package and character statements for the character matrix.
 Ontology can be parsed directly from `.obo` file using `get_OBO`
 function from the package *ontologyIndex* (Greene et
 al. [2017](https://doi.org/10.1093/bioinformatics/btw763)).
 
-``` r
-# get ontology
+```r
+# Get ontology.
 hao_obo<-get_OBO(system.file("data_onto", "HAO.obo", package = "ontoFAST"), extract_tags="everything", propagate_relationships = c("BFO:0000050", "is_a"))
 
-# get character statements
+# Get character statements.
 data(Sharkey_2011)
 
-# Let's select 30 characters from the statement list for the downstream annotation
+# Let's select 30 characters from the statement list for the downstream annotation.
 my.chars <- Sharkey_2011[1:30,1]
 print(my.chars)
 ```
 
-## Process data and run interactive session
+## Process data and run an interactive session
 
 To automatically process the data use `onto_process` function. This
 function parses synonyms, character statements, and character IDs into
 `hao_obo` object. By default, it also performs automatic annotation of
 character statements with ontology terms (`do.annot = TRUE`).
 
-``` r
-hao_obo<-onto_process(hao_obo, my.chars, do.annot = TRUE)
+```r
+hao_obo <- onto_process(hao_obo, my.chars, do.annot = TRUE)
 ```
 
 First, we have to create a new environment to store a variable that will
@@ -163,31 +163,31 @@ environment should be called `ontofast` (other names will not work), it
 enables global usage of the input variable for the functions operating
 during the interactive session. `ontoFAST` will not be working correctly
 without creating this new environment; it is recommended to set the
-empty enviroment as a parent for the created environment (see
+empty environment as a parent for the created environment (see
 [here](http://adv-r.had.co.nz/Environments.html)). Next, use the
 function `make_shiny_in()` to create an object in the `ontofast`
 environment, let's call it `shiny_in`. Note, the name of this variable
-is taken as an argument `shiny_in="shiny_in"` by the function
-`runOntoFast()`to launch the interactive session.
+is taken as an argument `shiny_in = "shiny_in"` by the function
+`runOntoFast()` to launch the interactive session.
 
-``` r
+```r
 ontofast <- new.env(parent = emptyenv())
 ontofast$shiny_in <- make_shiny_in(hao_obo)
 ```
 
 ### The interactive session
 
-Executing the `runOntoFast()` line strat the interactive session. It may
+Executing the `runOntoFast()` line starts the interactive session. It may
 take a few seconds until all characters are loaded. Annotate your
 character in the interactive session.
 
-``` r
+```r
 runOntoFast(is_a = c("is_a"), part_of = c("BFO:0000050"), shiny_in="shiny_in", file2save = "OntoFAST_shiny_in.RData")
 ```
 
 ## Save annotations for downstream analyses
 
-``` r
+```r
 out <- list2edges(ontofast$shiny_in$terms_selected_id)
 out <- cbind(out, get_onto_name(out[,2], hao_obo))
 print(out)
@@ -199,12 +199,12 @@ write.csv(out, "my_annotations.csv")
 We will assume that the annotations for our Hymenoptera data set have
 been completed. We can now query the annotated characters using
 Hymenoptera ontology, which is necessary for character amalgamation in
-PARAMO pipline.
+PARAMO pipeline.
 
 First, import the csv table with pre-cooked ontology annotations running
 the code below:
 
-``` r
+```r
 # Import annotations.
 hym_annot <- readRDS ("data/hym_annot.RDS")
 print(hym_annot)
@@ -213,12 +213,12 @@ print(hym_annot)
 To guide the character amalgamations in the PARAMO pipeline, we need
 first to cluster characters based on their ontology annotations. In the
 following chunk of code, we will import the HAO ontology in OBO format
-again. Then we will make a query to retrieve all characters located on
-three anatomical regions of the Hymenoptera anatomy: head, mesosoma and
+again. Then we will make a query to retrieve all characters located in
+three anatomical regions of the Hymenoptera anatomy: head, mesosoma, and
 metasoma. The annotated characters are associated with these regions via
-*part_of* or *is_a* relationships form the ontology.
+*part_of* or *is_a* relationships from the ontology.
 
-``` r
+```r
 # Import HAO.
 onto <- get_OBO("data/HAO.obo", extract_tags = "everything", 
                 propagate_relationships = c("BFO:0000050", "is_a"))
