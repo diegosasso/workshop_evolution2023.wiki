@@ -1,7 +1,13 @@
 
 ## Pre-workshop preparation
 
-For the main hands-on activities of the workshop, it is necessary to have R/Rstudio installed on your computer. It is also necessary to install our new package [ontophylo](https://github.com/diegosasso/ontophylo). Please use the link for the installation instructions. The workshop tutorials will also make use of some additional R packages for running analyses and plotting figures. Please, check the following list of packages that need to be installed.
+For the main hands-on activities of the workshop, it is necessary to have R/Rstudio installed on your computer.
+
+It is also necessary to install our new package [ontophylo](https://github.com/diegosasso/ontophylo).
+
+Please, download the installation file (`.tar.gz` or `.zip`) from the [link](https://github.com/diegosasso/ontophylo/releases/tag/v0.3.0-alpha). For installation, open RStudio, go to "Tools" > "Install Packages" > "Install From" > "Package Archive Files", and then select the installation file.
+
+The workshop tutorials will also make use of some additional R packages for running analyses and plotting figures. Please, check the following list of packages that need to be installed.
 
 You can install all the additional packages necessary for the workshop by running the chunk below in R/RStudio:
 ```R
